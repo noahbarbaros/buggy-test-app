@@ -1,0 +1,13 @@
+{
+  "name": "buggy-test-app",
+  "version": "1.0.0",
+  "description": "Test app with intentional bugs for testing issue tracking",
+  "main": "backend/userService.js",
+  "scripts": {
+    "start": "node backend/userService.js"
+  },
+  "keywords": ["testing", "bugs", "demo"],
+  "author": "Your Name",
+  "license": "MIT"
+}
+
